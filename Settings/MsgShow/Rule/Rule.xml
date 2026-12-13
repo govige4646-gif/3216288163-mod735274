@@ -1,0 +1,243 @@
+<SchoolRuleDefs><List>
+	<Def Name="UnearthingArtifact">
+		<DisplayName>秘闻-宝物出土</DisplayName>
+		<Desc>[NAME]在[PLACE]发现宝物即将出土。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="探寻机缘" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingCave1">
+		<DisplayName>秘闻-仙家洞府</DisplayName>
+		<Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="入内寻宝" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingCave2">
+		<DisplayName>秘闻-仙家洞府-严寒</DisplayName>
+		<Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="入内寻宝" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingCave3">
+		<DisplayName>秘闻-仙家洞府-炽热</DisplayName>
+		<Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="入内寻宝" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingCave4">
+		<DisplayName>秘闻-仙家洞府-炼器</DisplayName>
+		<Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="入内寻宝" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingCave5">
+		<DisplayName>秘闻-仙家洞府-炼丹</DisplayName>
+		<Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="入内寻宝" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+
+	<Def Name="TracesOfAncientBook">
+		<DisplayName>秘闻-古书踪迹</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现已经有很多修行者来此寻觅古书踪迹。</Desc>
+		<Selection>
+			<li Type="Divine" DisplayName="演算天机" Desc="在遇到此类事件时，优先演算天机。"/>
+			<li Type="Search" DisplayName="四面搜索" Desc="在遇到此类事件时，四面搜索。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="UnearthingManual">
+		<DisplayName>秘闻-秘籍出土</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现众人已经为了争夺秘籍而大打出手。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="力压群雄" Desc="在遇到此类事件时，强行夺取机缘。"/>
+			<li Type="BideYourTime" DisplayName="伺机夺取" Desc="在遇到此类事件时，伺机夺取机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingMiracle1">
+		<DisplayName>秘闻-神通现世</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现刚刚出土的龙崖石刻附近已经聚集了不少修行者。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="静坐参悟" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingMiracle2">
+		<DisplayName>秘闻-神通现世-严寒</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现刚刚出土的龙崖石刻附近已经聚集了不少修行者。</Desc>
+		<Selection>
+			<li Type="Good" Default="1" DisplayName="静坐参悟" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingMiracle3">
+		<DisplayName>秘闻-神通现世-炽热</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现刚刚出土的龙崖石刻附近已经聚集了不少修行者。</Desc>
+		<Selection>
+			<li Type="Good" Default="1" DisplayName="静坐参悟" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+		</Selection>
+	</Def>
+	<Def Name="ManifestingMandate">
+		<DisplayName>秘闻-道统现世</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现此处竟然是《[LAW]》的道统传承，传承被一座前古仙阵围绕，似乎是古代仙人为挑选适合道统的传承者而设置的封印。阵法之中电光流转，似乎蕴含莫大的神通法力。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="强行夺取" Desc="在遇到此类事件时，强行夺取机缘。"/>
+			<li Type="AcceptTeachings" DisplayName="接受传承" Desc="在遇到此类事件时，优先接受传承。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+
+	<Def Name="City_Base">
+		<DisplayName>城市</DisplayName>
+		<Desc>[NAME]来到了[PLACE]，发现此地人烟稠密，贸易兴盛。</Desc>
+		<Selection>
+			<li Type="Recruit" DisplayName="寻觅弟子" Desc="遇到这种事应寻觅弟子"/>
+			<li Type="Kidnap" DisplayName="掳掠凡人" Desc="遇到这种事应掳掠凡人"/>
+			<li Type="Preach" DisplayName="助人行善" Desc="遇到这种事应助人行善"/>
+            <li Type="Business" DisplayName="采购物资" Desc="遇到这种事应采购物资"/>
+			<li Type="Bye" Default="1" DisplayName="离去" Desc="遇到这种事不必浪费时间。"/>
+		</Selection>
+	</Def>
+    <Def Name="Business_Base">
+		<DisplayName>采购物资</DisplayName>
+		<Desc>[NAME]发现此处货商业发达，物美价廉，便决定采购一批物资回山门。</Desc>
+		<Selection>
+			<li Type="Food" Default="1" DisplayName="采购食物" Desc="采购食物"/>
+			<li Type="Marble" DisplayName="采购大理石" Desc="采购大理石"/>
+			<li Type="Wood" DisplayName="采购木料" Desc="采购木料"/>
+            <li Type="Iron" DisplayName="采购铁矿石" Desc="采购铁矿石"/>
+			<li Type="Cotton" Default="1" DisplayName="采购棉花" Desc="采购棉花"/>
+		</Selection>
+	</Def>
+
+	<Def Name="BuildCurb_all">
+		<DisplayName>建设奇观</DisplayName>
+		<Desc>建设奇观的过程中，在遇到情况时采取的态度。</Desc>
+		<Selection>
+			<li Type="Bye" DisplayName="不予理会" Desc="不理会他们，继续建设奇观。"/>
+			<li Type="Bad" Default="1" DisplayName="处理事件" Desc="停止建设奇观，并处理事件。"/>
+		</Selection>
+	</Def>
+	<Def Name="Outs_all">
+		<DisplayName>代理上任</DisplayName>
+		<Desc>代理人上任的过程中，在遇到情况时采取的态度。</Desc>
+		<Selection>
+			<li Type="lingshi" DisplayName="送点灵石" Desc="遇到这种事，送点灵石解决问题。"/>
+			<li Type="Bye" Default="1" DisplayName="说服" Desc="遇到这种事，通过说服解决问题。"/>
+		</Selection>
+	</Def>
+	<Def Name="OutSpread_GoodMood">
+		<DisplayName>绿楼坊</DisplayName>
+		<Desc>绿楼坊可供修仙弟子娱乐。</Desc>
+		<Selection>
+			<li Type="Good" Default="1" DisplayName="娱乐" Desc="劳逸结合。"/>
+		</Selection>
+	</Def>
+	
+	<Def Name="xiuxingbaodi">
+		<DisplayName>修行宝地</DisplayName>
+		<Desc>游历天下时，遇到仙家机缘修行宝地时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="就地修炼" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	
+	<Def Name="xueyuanqy">
+		<DisplayName>雪原奇遇</DisplayName>
+		<Desc>游历大雪原时，遇到异兽时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="探寻机缘" Desc="在遇到此类事件时，优先主动探索机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事主动躲开，不要惹事。"/>
+		</Selection>
+	</Def>
+	<Def Name="Story_LingZhiGet">
+		<DisplayName>野生灵根</DisplayName>
+		<Desc>游历天下时，遇到野生灵根时采取的态度。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="寻览灵根" Desc="在遇到此类事件时，优先探索灵根。"/>
+			<li Type="zhenfa" DisplayName="布置阵法" Desc="在遇到此类事件时，优先布置阵法"/>
+            <li Type="shouhuo" DisplayName="收获灵根" Desc="在遇到此类事件时，优先收获灵根。"/>
+			<li Type="guangguang" DisplayName="随便逛逛" Desc="在遇到此类事件时，优先探寻其他机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事不必浪费时间。"/>
+		</Selection>
+	</Def>
+	<Def Name="Story_LingZhiBeg">
+		<DisplayName>门派灵根</DisplayName>
+		<Desc>游历天下时，遇到门派灵根时采取的态度。</Desc>
+		<Selection>
+			<li Type="Good" DisplayName="求取灵根" Desc="在遇到此类事件时，优先求取灵根。"/>
+			<li Type="guangguang" DisplayName="随便逛逛" Desc="在遇到此类事件时，优先探寻其他机缘。"/>
+			<li Type="Bye" Default="1" DisplayName="勿生事端" Desc="遇到这种事不必浪费时间。"/>
+		</Selection>
+	</Def>
+
+	<Def Name="lingguangyishan1">
+		<DisplayName>普通感悟</DisplayName>
+		<Desc>出现野普通感悟时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+	<Def Name="lingguangyishan2">
+		<DisplayName>修行感悟</DisplayName>
+		<Desc>出现修行感悟时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+	<Def Name="lingguangyishan3">
+		<DisplayName>突破感悟</DisplayName>
+		<Desc>出现突破感悟时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+	<Def Name="lingguangyishan4">
+		<DisplayName>结丹感悟</DisplayName>
+		<Desc>出现结丹感悟时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+	<Def Name="lingguangyishan5">
+		<DisplayName>渡劫感悟</DisplayName>
+		<Desc>出现渡劫感悟时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+	<Def Name="lingguangyishan6">
+		<DisplayName>丹器感悟</DisplayName>
+		<Desc>出现丹器感悟时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+	<Def Name="lingguangyishan7">
+		<DisplayName>灵兽感悟</DisplayName>
+		<Desc>出现灵兽感悟时所采取的行为。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+	<Def Name="dailidianshijian">
+		<DisplayName>代理点事件</DisplayName>
+		<Desc>代理点出现随机事件的结果。</Desc>
+		<Selection>
+			<li Type="Any" Default="1" DisplayName="忽略" Desc="无视这个消息。"/>
+		</Selection>
+	</Def>
+
+</List></SchoolRuleDefs>
